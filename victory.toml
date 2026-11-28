@@ -1,0 +1,10 @@
+﻿console = "series-s"
+dlss = "performance"
+frame_generation = true
+frame_gen_type = "fsr3"
+mfg_unlocker = true
+light_estimate = 1.0
+reflection_estimate = false
+ray_tracing = false
+water_light = false
+early_depth_test = true
